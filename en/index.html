@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticketify — Sell more tickets. Know what works.</title>
+<meta name="description" content="Ticketing for event organizers: every channel gets its own link and you see the source of every sale. Payments via Stripe, payout every Monday.">
+<link rel="canonical" href="https://business.ticketify.cc/en">
+<link rel="alternate" hreflang="cs-CZ" href="https://business.ticketify.cc/">
+<link rel="alternate" hreflang="en" href="https://business.ticketify.cc/en">
+<link rel="alternate" hreflang="x-default" href="https://business.ticketify.cc/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ticketify">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Ticketify — Sell more tickets. Know what works.">
+<meta property="og:description" content="Ticketing for event organizers: every channel gets its own link and you see the source of every sale. Payments via Stripe, payout every Monday.">
+<meta property="og:url" content="https://business.ticketify.cc/en">
+<meta property="og:image" content="https://business.ticketify.cc/og-image-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/barlow-condensed-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+button:disabled{opacity:.5;cursor:not-allowed}.ferr{font-size:13px;color:#B42318}.inv{border-color:#DC2626!important;background:#FFF7F7!important}.cb{position:fixed;left:16px;bottom:16px;z-index:100;max-width:540px;width:calc(100% - 32px);box-sizing:border-box;background:#fff;color:#101114;border:1px solid #E3E5EA;border-radius:14px;box-shadow:0 24px 60px -20px rgba(16,24,40,.45);padding:20px;font:14px/1.5 Inter,system-ui,sans-serif}.cb h2{font:700 16px/1.3 Inter,system-ui,sans-serif;margin:0 0 6px;text-transform:none;font-style:normal}.cb p{margin:0 0 14px;color:#3F4654}.cb a{color:#615FFF}.cb .row{display:flex;flex-wrap:wrap;gap:8px}.cb button{min-height:44px;padding:0 16px;border-radius:8px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}.cb .pri{background:#101114;color:#fff;border:1px solid #101114}.cb .sec{background:#fff;color:#101114;border:1px solid #CDD1D9}.cb .opt{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 0;border-top:1px solid #F0F1F4;cursor:pointer}.cb .opt input{width:20px;height:20px;accent-color:#615FFF;flex:none}.cb small{color:#6B7280}.cb .on{color:#15803D;font-weight:600;white-space:nowrap}.cb-set{margin:0 0 14px}@media(max-width:480px){.cb{left:8px;bottom:8px;width:calc(100% - 16px)}.cb button{flex:1 1 100%}}
+body{margin:0;background:#F6F6F4;color:#101114;font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.d{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;line-height:.94;margin:0;text-wrap:balance;letter-spacing:-.005em}
+.m{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.06em}
+.k{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#6B7280}
+.hl{background:#615FFF;color:#fff;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px);box-sizing:border-box}
+.card{background:#fff;border:1px solid #E3E5EA;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 10px 0 20px;border-radius:8px;background:#615FFF;color:#fff;text-decoration:none;font:600 16px Inter,sans-serif;border:0;cursor:pointer;transition:transform .2s,background .2s}.btn:hover{background:#4F4DF0;transform:translateY(-1px);color:#fff}
+.btn i{font-style:normal;width:28px;height:28px;border-radius:6px;background:#D9FF47;color:#101114;display:grid;place-items:center;font-weight:700}
+.b2{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:1px solid #CDD1D9;background:#fff;color:#101114;text-decoration:none;font:600 16px Inter,sans-serif}.b2:hover{border-color:#101114}
+.btn:focus-visible,.b2:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #D9FF47;outline-offset:2px}
+.gx{transform-origin:left;animation:gx 1.3s cubic-bezier(.2,.7,.2,1) both}@keyframes gx{from{transform:scaleX(0)}}.gy{transform-origin:bottom;animation:gy 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes gy{from{transform:scaleY(0)}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out .3s forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.fade{animation:fade 1.4s ease .5s both}@keyframes fade{from{opacity:0}}.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) 1.6s both}@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}
+@supports (animation-timeline:view()){.sv{animation-timeline:view();animation-range:entry 5% cover 35%;animation-delay:0s}}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .pm{transform:rotate(45deg)}
+input[type=number],input[type=text],input[type=email],input[type=tel]{font:16px Inter,sans-serif;width:100%;box-sizing:border-box;min-height:46px;padding:10px 12px;border:1px solid #CDD1D9;border-radius:8px;background:#fff;color:#101114}
+@media(max-width:860px){.navlinks{display:none!important}}.short{display:none}@media(min-width:641px){.mob-only{display:none!important}}
+@media(max-width:640px){.kpi{grid-template-columns:1fr!important}.mob-hide{display:none!important}.evrow{grid-template-columns:40px minmax(0,1fr) auto!important;gap:10px!important;padding:12px 14px!important}.clock span{font-size:20px!important;padding:6px!important}.big{font-size:34px!important}.phone{flex-basis:100%!important;max-width:300px}}
+@media(max-width:480px){.btn,.b2{width:100%;box-sizing:border-box;justify-content:space-between}.b2{justify-content:center}.navbtn{width:auto!important}.short{display:inline}.long{display:none}}@media(max-width:640px){.side{display:none!important}.floaty{position:static!important;margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div style="min-width:0">
+
+<!-- NAV -->
+<header style="position:sticky;top:0;z-index:20;background:rgba(246,246,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid #E3E5EA">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;flex-wrap:wrap">
+<a href="#top" style="display:flex;align-items:center;gap:8px;text-decoration:none" aria-label="Ticketify">
+<svg width="24" height="20" viewBox="0 0 26 22" aria-hidden="true"><rect width="26" height="22" rx="4" fill="#615FFF"/><path d="M7 11.5l4 4 8-9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span style="font-weight:700;font-size:18px;letter-spacing:-.02em">Ticketify</span>
+</a>
+<nav class="navlinks" style="display:flex;gap:26px;font-size:15px;font-weight:500;color:#3F4654">
+<a href="#odkazy" style="text-decoration:none">Analytics</a>
+<a href="#produkt" style="text-decoration:none">Product</a>
+<a href="#permanentky" style="text-decoration:none">Season passes</a>
+<a href="#penize" style="text-decoration:none">Payouts</a>
+<a href="#kalkulacka" style="text-decoration:none">Calculator</a>
+</nav>
+<div style="display:flex;gap:12px;align-items:center">
+<div role="group" aria-label="Language" style="display:flex;border:1px solid #CDD1D9;border-radius:8px;overflow:hidden;font-size:13px;font-weight:600;background:#fff"><a href="/" lang="cs" hreflang="cs" style="display:grid;place-items:center;min-width:40px;min-height:40px;color:#3F4654;text-decoration:none">CZ</a><a href="/en" lang="en" hreflang="en" aria-current="page" style="display:grid;place-items:center;min-width:40px;min-height:40px;background:#101114;color:#fff;text-decoration:none">EN</a></div>
+<a href="#demo" class="btn navbtn" style="min-height:42px;padding:0 6px 0 16px;font-size:15px"><span class="long">Book a demo</span><span class="short">Demo</span> <i style="width:26px;height:26px">→</i></a>
+</div>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="padding:clamp(48px,6vw,88px) 0 clamp(56px,6vw,88px);overflow:hidden">
+<div class="wrap" style="display:flex;flex-direction:column;gap:clamp(40px,5vw,64px)">
+<div class="up" style="display:flex;flex-wrap:wrap;gap:28px 64px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 560px;display:flex;flex-direction:column;gap:22px">
+<span class="m" style="color:#615FFF">→ Ticketing for event organizers</span>
+<h1 class="d" style="font-size:clamp(44px,6.8vw,96px)">Sell more tickets.<br><span class="hl">Know what works.</span></h1>
+</div>
+<div style="flex:1 1 360px;max-width:440px;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font-size:18px;color:#3F4654">Every channel gets its own link. For every sale you see where the customer came from, so you know where your marketing budget actually works.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="#demo" class="btn">Book a 30-min demo <i>→</i></a><a href="#kalkulacka" class="b2">Calculate your costs</a></div>
+</div>
+</div>
+
+<!-- product window -->
+<div style="position:relative">
+<div class="card up" style="overflow:hidden;box-shadow:0 30px 60px -30px rgba(40,40,120,.35),0 1px 2px rgba(16,24,40,.05);animation-delay:.15s">
+<div style="display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #E3E5EA;background:#FAFAFB">
+<span style="width:10px;height:10px;border-radius:50%;background:#E3E5EA"></span><span style="width:10px;height:10px;border-radius:50%;background:#E3E5EA"></span><span style="width:10px;height:10px;border-radius:50%;background:#E3E5EA"></span>
+<span style="margin-left:12px;font-size:12px;color:#6B7280;background:#fff;border:1px solid #E3E5EA;border-radius:6px;padding:3px 10px">organizer.ticketify.cc</span>
+</div>
+<div style="display:flex;min-height:420px">
+<aside class="side" style="width:200px;flex:none;border-right:1px solid #E3E5EA;padding:16px 12px;display:flex;flex-direction:column;gap:4px;font-size:14px;color:#3F4654">
+<span style="display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;background:#EEF0FF;color:#615FFF;font-weight:600"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Overview</span>
+<span style="display:flex;align-items:center;gap:8px;padding:7px 10px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/></svg>Events</span>
+<span style="display:flex;align-items:center;gap:8px;padding:7px 10px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg>Event series</span>
+</aside>
+<div style="flex:1;min-width:0;padding:20px;display:flex;flex-direction:column;gap:16px;background:#fff">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><span style="font-weight:600">Overview</span><span style="font-size:13px;color:#3F4654;border:1px solid #E3E5EA;border-radius:6px;padding:4px 10px">Last 30 days</span></div>
+<div class="kpi" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:1px;background:#E3E5EA;border:1px solid #E3E5EA;border-radius:10px;overflow:hidden">
+<div style="padding:14px 16px;display:flex;flex-direction:column;gap:6px;background:#fff"><span class="k">Tickets sold</span><span style="display:flex;gap:8px;align-items:center"><b style="font-size:24px">326</b><span style="font-size:11px;background:#E9F9EF;color:#15803D;border-radius:4px;padding:1px 6px">+12 %</span></span></div>
+<div style="padding:14px 16px;display:flex;flex-direction:column;gap:6px;background:#fff"><span class="k">Revenue</span><span style="display:flex;gap:8px;align-items:center"><b style="font-size:24px;white-space:nowrap">97 800 Kč</b><span style="font-size:11px;background:#E9F9EF;color:#15803D;border-radius:4px;padding:1px 6px">+8 %</span></span></div>
+<div style="padding:14px 16px;display:flex;flex-direction:column;gap:6px;background:#fff"><span class="k">Link conversion</span><span style="display:flex;gap:8px;align-items:center"><b style="font-size:24px">22 %</b><span style="font-size:11px;color:#6B7280">326 of 1 480</span></span></div>
+</div>
+<div style="border:1px solid #E3E5EA;border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span class="k">Sales · tickets per day</span>
+<div style="position:relative;height:190px">
+<svg viewBox="0 0 600 180" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="Daily sales chart: one peak after the announcement and another before the event">
+<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#615FFF" stop-opacity=".22"/><stop offset="1" stop-color="#615FFF" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 45H600M0 90H600M0 135H600" stroke="#F0F1F4" vector-effect="non-scaling-stroke"/>
+<path class="fade" d="M0.0,152.2 C3.4,130.4 13.8,38.2 20.7,21.3 C27.6,4.3 34.5,37.0 41.4,50.4 C48.3,63.7 55.2,89.2 62.1,101.3 C69.0,113.4 75.9,118.2 82.8,123.1 C89.7,127.9 96.6,130.4 103.4,130.4 C110.3,130.4 117.2,121.9 124.1,123.1 C131.0,124.3 137.9,136.4 144.8,137.6 C151.7,138.8 158.6,136.4 165.5,130.4 C172.4,124.3 179.3,109.8 186.2,101.3 C193.1,92.8 200.0,78.2 206.9,79.5 C213.8,80.7 220.7,102.5 227.6,108.5 C234.5,114.6 241.4,113.4 248.3,115.8 C255.2,118.2 262.1,120.7 269.0,123.1 C275.9,125.5 282.8,132.8 289.7,130.4 C296.6,127.9 303.4,114.6 310.3,108.5 C317.2,102.5 324.1,94.0 331.0,94.0 C337.9,94.0 344.8,104.9 351.7,108.5 C358.6,112.2 365.5,115.8 372.4,115.8 C379.3,115.8 386.2,112.2 393.1,108.5 C400.0,104.9 406.9,97.6 413.8,94.0 C420.7,90.4 427.6,85.5 434.5,86.7 C441.4,87.9 448.3,101.3 455.2,101.3 C462.1,101.3 469.0,91.6 475.9,86.7 C482.8,81.9 489.7,73.4 496.6,72.2 C503.4,71.0 510.3,81.9 517.2,79.5 C524.1,77.0 531.0,64.9 537.9,57.6 C544.8,50.4 551.7,43.1 558.6,35.8 C565.5,28.5 572.4,10.4 579.3,14.0 C586.2,17.6 596.6,50.4 600.0,57.6 L600,180 L0,180 Z" fill="url(#ga)"/>
+<path class="draw" pathLength="1" d="M0.0,152.2 C3.4,130.4 13.8,38.2 20.7,21.3 C27.6,4.3 34.5,37.0 41.4,50.4 C48.3,63.7 55.2,89.2 62.1,101.3 C69.0,113.4 75.9,118.2 82.8,123.1 C89.7,127.9 96.6,130.4 103.4,130.4 C110.3,130.4 117.2,121.9 124.1,123.1 C131.0,124.3 137.9,136.4 144.8,137.6 C151.7,138.8 158.6,136.4 165.5,130.4 C172.4,124.3 179.3,109.8 186.2,101.3 C193.1,92.8 200.0,78.2 206.9,79.5 C213.8,80.7 220.7,102.5 227.6,108.5 C234.5,114.6 241.4,113.4 248.3,115.8 C255.2,118.2 262.1,120.7 269.0,123.1 C275.9,125.5 282.8,132.8 289.7,130.4 C296.6,127.9 303.4,114.6 310.3,108.5 C317.2,102.5 324.1,94.0 331.0,94.0 C337.9,94.0 344.8,104.9 351.7,108.5 C358.6,112.2 365.5,115.8 372.4,115.8 C379.3,115.8 386.2,112.2 393.1,108.5 C400.0,104.9 406.9,97.6 413.8,94.0 C420.7,90.4 427.6,85.5 434.5,86.7 C441.4,87.9 448.3,101.3 455.2,101.3 C462.1,101.3 469.0,91.6 475.9,86.7 C482.8,81.9 489.7,73.4 496.6,72.2 C503.4,71.0 510.3,81.9 517.2,79.5 C524.1,77.0 531.0,64.9 537.9,57.6 C544.8,50.4 551.7,43.1 558.6,35.8 C565.5,28.5 572.4,10.4 579.3,14.0 C586.2,17.6 596.6,50.4 600.0,57.6" fill="none" stroke="#615FFF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>
+</div>
+<div style="display:flex;justify-content:space-between"><span style="font-size:11px;color:#9AA0AB">Event announced</span><span style="font-size:11px;color:#9AA0AB">Today</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="card pop floaty" style="position:absolute;right:-12px;bottom:-26px;padding:14px 16px;display:flex;gap:12px;align-items:center;width:270px;box-shadow:0 18px 40px -16px rgba(16,24,40,.3)">
+<span style="width:36px;height:36px;border-radius:50%;background:#D9FF47;display:grid;place-items:center;flex:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#101114" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>
+<span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:14px;font-weight:600">New purchase · 2× 300 Kč</span><span style="font-size:12px;color:#6B7280">Source: Newsletter · /evt/jaro-nl</span></span>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;margin-top:8px">
+<span style="font-size:12px;color:#6B7280">Organizer overview with sample data</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:500;color:#3F4654">
+<span>✓ Payments via Stripe</span><span>✓ Payout every Monday</span><span>✓ GDPR-compliant consents</span><span>✓ Automatic invoices</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ATTRIBUTION -->
+<section id="odkazy" style="background:#fff;border-top:1px solid #E3E5EA;border-bottom:1px solid #E3E5EA;padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:18px">
+<span class="m" style="color:#615FFF">01 · Attribution</span>
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Every channel gets <span class="hl">its own link.</span></h2>
+</div>
+<div style="flex:1 1 340px;max-width:420px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+<p style="margin:0;color:#3F4654">Instagram, newsletter, influencer, poster. Clicks, purchases and revenue per channel, live while you sell.</p>
+</div>
+</div>
+<div class="card" style="overflow:hidden">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #E3E5EA;align-items:center">
+<span style="font-weight:600">Spring concert · Campaign links</span>
+<span style="display:flex;gap:8px;align-items:center;font-size:12px;color:#15803D"><span class="pulse" style="width:8px;height:8px;border-radius:50%;background:#22C55E"></span>Live</span>
+</div>
+<div class="mob-hide" style="overflow-x:auto">
+<table style="width:100%;min-width:720px;border-collapse:collapse;font-size:14px">
+<thead><tr style="text-align:left">
+<th class="k" style="padding:12px 20px;border-bottom:1px solid #E3E5EA">Channel</th><th class="k" style="padding:12px 12px;border-bottom:1px solid #E3E5EA">Link</th><th class="k" style="padding:12px 12px;border-bottom:1px solid #E3E5EA;text-align:right">Clicks</th><th class="k" style="padding:12px 12px;border-bottom:1px solid #E3E5EA;width:30%">Purchases</th><th class="k" style="padding:12px 12px;border-bottom:1px solid #E3E5EA;text-align:right">Conversion</th><th class="k" style="padding:12px 20px;border-bottom:1px solid #E3E5EA;text-align:right">Revenue</th>
+</tr></thead>
+<tbody>
+
+<tr>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;font-weight:600">Newsletter</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-nl</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">410</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:100.0%;background:#615FFF"></div></div><b style="width:32px;text-align:right">142</b></div></td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">35 %</td>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;text-align:right;font-weight:600;white-space:nowrap">42 600 Kč</td>
+</tr>
+
+<tr>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;font-weight:600">Instagram · bio</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-ig</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">520</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:67.61%;background:#615FFF"></div></div><b style="width:32px;text-align:right">96</b></div></td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">18 %</td>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;text-align:right;font-weight:600;white-space:nowrap">28 800 Kč</td>
+</tr>
+
+<tr>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;font-weight:600">Influencer</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-petra</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">300</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:42.96%;background:#615FFF"></div></div><b style="width:32px;text-align:right">61</b></div></td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">20 %</td>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;text-align:right;font-weight:600;white-space:nowrap">18 300 Kč</td>
+</tr>
+
+<tr>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;font-weight:600">Facebook Ads</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-fb</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">210</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:12.68%;background:#FF5A4F"></div></div><b style="width:32px;text-align:right">18</b></div></td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">9 %</td>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;text-align:right;font-weight:600;white-space:nowrap">5 400 Kč</td>
+</tr>
+
+<tr>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;font-weight:600">Venue poster</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-plakat</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">40</td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:6.34%;background:#615FFF"></div></div><b style="width:32px;text-align:right">9</b></div></td>
+<td style="padding:13px 12px;border-bottom:1px solid #F0F1F4;text-align:right;color:#3F4654">22 %</td>
+<td style="padding:13px 20px;border-bottom:1px solid #F0F1F4;text-align:right;font-weight:600;white-space:nowrap">2 700 Kč</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+<div class="mob-only" style="display:flex;flex-direction:column">
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;gap:10px"><b>Newsletter</b><b style="white-space:nowrap">42 600 Kč</b></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:100.0%;background:#615FFF"></div></div><span style="font-size:13px;white-space:nowrap">142 purchases · 35 %</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-nl · 410 clicks</span>
+</div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;gap:10px"><b>Instagram · bio</b><b style="white-space:nowrap">28 800 Kč</b></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:67.61%;background:#615FFF"></div></div><span style="font-size:13px;white-space:nowrap">96 purchases · 18 %</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-ig · 520 clicks</span>
+</div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;gap:10px"><b>Influencer</b><b style="white-space:nowrap">18 300 Kč</b></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:42.96%;background:#615FFF"></div></div><span style="font-size:13px;white-space:nowrap">61 purchases · 20 %</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-petra · 300 clicks</span>
+</div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;gap:10px"><b>Facebook Ads</b><b style="white-space:nowrap">5 400 Kč</b></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:12.68%;background:#FF5A4F"></div></div><span style="font-size:13px;white-space:nowrap">18 purchases · 9 %</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-fb · 210 clicks</span>
+</div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;gap:10px"><b>Venue poster</b><b style="white-space:nowrap">2 700 Kč</b></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;height:8px;border-radius:4px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;border-radius:4px;width:6.34%;background:#615FFF"></div></div><span style="font-size:13px;white-space:nowrap">9 purchases · 22 %</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#6B7280">/evt/jaro-plakat · 40 clicks</span>
+</div>
+
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1px;background:#E3E5EA;border-top:1px solid #E3E5EA">
+<div style="padding:16px 20px;display:flex;flex-direction:column;gap:4px;background:#FAFAFB"><span class="k">Cost per purchase · Facebook Ads</span><b style="font-size:22px;color:#DC2626">500 Kč</b><span style="font-size:12px;color:#6B7280">9 000 Kč on ads ÷ 18 purchases</span></div>
+<div style="padding:16px 20px;display:flex;flex-direction:column;gap:4px;background:#FAFAFB"><span class="k">Cost per purchase · Influencer</span><b style="font-size:22px">82 Kč</b><span style="font-size:12px;color:#6B7280">5 000 Kč ÷ 61 purchases</span></div>
+<div style="padding:16px 20px;display:flex;flex-direction:column;gap:4px;background:#FAFAFB"><span class="k">Cost per purchase · Newsletter</span><b style="font-size:22px;color:#15803D">0 Kč</b><span style="font-size:12px;color:#6B7280">142 purchases at no cost</span></div>
+</div>
+</div>
+<span style="font-size:12px;color:#6B7280">Sample data</span>
+</div>
+</section>
+
+<!-- HOW -->
+<section style="padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">How it works</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px">
+<div class="card up sv" style="padding:22px;display:flex;flex-direction:column;gap:12px"><span class="m" style="width:36px;height:36px;border-radius:8px;display:grid;place-items:center;background:#101114;color:#D9FF47;font-size:14px">1</span><b style="font-size:18px">Create links</b><span style="font-size:15px;color:#3F4654">One for each channel.</span></div>
+<div class="card up sv" style="padding:22px;display:flex;flex-direction:column;gap:12px"><span class="m" style="width:36px;height:36px;border-radius:8px;display:grid;place-items:center;background:#101114;color:#D9FF47;font-size:14px">2</span><b style="font-size:18px">The customer buys</b><span style="font-size:15px;color:#3F4654">On mobile, in a few clicks, no sign-up.</span></div>
+<div class="card up sv" style="padding:22px;display:flex;flex-direction:column;gap:12px"><span class="m" style="width:36px;height:36px;border-radius:8px;display:grid;place-items:center;background:#101114;color:#D9FF47;font-size:14px">3</span><b style="font-size:18px">You see the source</b><span style="font-size:15px;color:#3F4654">Clicks, purchases and revenue per channel.</span></div>
+<div class="card up sv" style="padding:22px;display:flex;flex-direction:column;gap:12px"><span class="m" style="width:36px;height:36px;border-radius:8px;display:grid;place-items:center;background:#615FFF;color:#fff;font-size:14px">4</span><b style="font-size:18px">You know your customers</b><span style="font-size:15px;color:#3F4654">To the extent GDPR allows.</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="#demo" class="btn">Try it on your next event <i>→</i></a></div>
+</div>
+</section>
+
+<!-- PRODUCT: ADMIN + STOREFRONT -->
+<section id="produkt" style="background:#fff;border-top:1px solid #E3E5EA;border-bottom:1px solid #E3E5EA;padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:18px">
+<span class="m" style="color:#615FFF">02 · Product</span>
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">An overview for you. <span class="hl">Two clicks for your customer.</span></h2>
+</div>
+<div style="flex:1 1 340px;max-width:420px;display:flex;flex-wrap:wrap;gap:8px">
+<span style="font-size:13px;font-weight:500;border:1px solid #E3E5EA;border-radius:999px;padding:6px 12px;background:#FAFAFB">Seated & general admission</span>
+<span style="font-size:13px;font-weight:500;border:1px solid #E3E5EA;border-radius:999px;padding:6px 12px;background:#FAFAFB">Ticket types</span>
+<span style="font-size:13px;font-weight:500;border:1px solid #E3E5EA;border-radius:999px;padding:6px 12px;background:#FAFAFB">PDF with QR code</span>
+<span style="font-size:13px;font-weight:500;border:1px solid #E3E5EA;border-radius:999px;padding:6px 12px;background:#FAFAFB">Czech & English</span>
+<span style="font-size:13px;font-weight:500;border:1px solid #E3E5EA;border-radius:999px;padding:6px 12px;background:#FAFAFB">Organizer page</span>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div class="card" style="flex:1 1 600px;min-width:0;overflow:hidden">
+<div style="display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #E3E5EA;align-items:center;flex-wrap:wrap"><span style="font-weight:600">Events</span><span style="font-size:13px;color:#fff;background:#615FFF;border-radius:6px;padding:5px 10px">+ New event</span></div>
+
+<div class="evrow" style="display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,150px) 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid #F0F1F4">
+<div style="text-align:center;line-height:1.1"><b style="font-size:20px;display:block">14</b><span class="k" style="font-size:10px">MAR</span></div>
+<div style="min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Spring concert</span><span style="font-size:12px;color:#6B7280">Main hall · Prague</span></div>
+<div class="mob-hide" style="display:flex;flex-direction:column;gap:5px"><span style="font-size:12px;color:#3F4654">326 / 450</span><div style="height:5px;border-radius:3px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;width:72%;background:#615FFF;border-radius:3px"></div></div></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><b style="font-size:14px;white-space:nowrap">97 800 Kč</b><span style="font-size:11px;border-radius:4px;padding:1px 6px;background:#E9F9EF;color:#15803D">Published</span></div>
+</div>
+
+<div class="evrow" style="display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,150px) 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid #F0F1F4">
+<div style="text-align:center;line-height:1.1"><b style="font-size:20px;display:block">28</b><span class="k" style="font-size:10px">MAR</span></div>
+<div style="min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Digital Day conference</span><span style="font-size:12px;color:#6B7280">Congress hall · Brno</span></div>
+<div class="mob-hide" style="display:flex;flex-direction:column;gap:5px"><span style="font-size:12px;color:#3F4654">610 / 800</span><div style="height:5px;border-radius:3px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;width:76%;background:#615FFF;border-radius:3px"></div></div></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><b style="font-size:14px;white-space:nowrap">915 000 Kč</b><span style="font-size:11px;border-radius:4px;padding:1px 6px;background:#E9F9EF;color:#15803D">Published</span></div>
+</div>
+
+<div class="evrow" style="display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,150px) 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid #F0F1F4">
+<div style="text-align:center;line-height:1.1"><b style="font-size:20px;display:block">05</b><span class="k" style="font-size:10px">APR</span></div>
+<div style="min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Home match · round 1</span><span style="font-size:12px;color:#6B7280">Sports hall · Ostrava</span></div>
+<div class="mob-hide" style="display:flex;flex-direction:column;gap:5px"><span style="font-size:12px;color:#3F4654">0 / 2 400</span><div style="height:5px;border-radius:3px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;width:0%;background:#615FFF;border-radius:3px"></div></div></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><b style="font-size:14px;white-space:nowrap">—</b><span style="font-size:11px;border-radius:4px;padding:1px 6px;background:#F0F1F4;color:#3F4654">Draft</span></div>
+</div>
+
+<div class="evrow" style="display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,150px) 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid #F0F1F4">
+<div style="text-align:center;line-height:1.1"><b style="font-size:20px;display:block">19</b><span class="k" style="font-size:10px">JUN</span></div>
+<div style="min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Summer festival</span><span style="font-size:12px;color:#6B7280">Riverside grounds · Plzeň</span></div>
+<div class="mob-hide" style="display:flex;flex-direction:column;gap:5px"><span style="font-size:12px;color:#3F4654">2 140 / 5 000</span><div style="height:5px;border-radius:3px;background:#F0F1F4;overflow:hidden"><div class="gx sv" style="height:100%;width:43%;background:#615FFF;border-radius:3px"></div></div></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><b style="font-size:14px;white-space:nowrap">1 284 000 Kč</b><span style="font-size:11px;border-radius:4px;padding:1px 6px;background:#E9F9EF;color:#15803D">Published</span></div>
+</div>
+
+</div>
+<div class="phone" style="flex:0 1 300px;min-width:0;margin:0 auto;border:10px solid #101114;border-radius:36px;background:#fff;overflow:hidden;box-shadow:0 30px 60px -30px rgba(16,24,40,.45)">
+<div style="display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #E3E5EA"><svg width="16" height="14" viewBox="0 0 26 22" aria-hidden="true"><rect width="26" height="22" rx="4" fill="#615FFF"/><path d="M7 11.5l4 4 8-9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b style="font-size:13px">Ticketify</b></div>
+<div style="height:96px;background:linear-gradient(135deg,#615FFF,#8B8AFF);position:relative"><span style="position:absolute;left:16px;bottom:-22px;width:48px;height:48px;border-radius:50%;background:#fff;border:2px solid #fff;display:grid;place-items:center;font-weight:700;color:#615FFF;box-shadow:0 2px 6px rgba(0,0,0,.12)">CC</span></div>
+<div style="padding:32px 16px 18px;display:flex;flex-direction:column;gap:12px">
+<b style="font-size:17px">City Culture Centre</b>
+<span style="font-size:12px;color:#6B7280">Upcoming events</span>
+<div style="border:1px solid #E3E5EA;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px"><b style="font-size:14px">Spring concert</b><span style="font-size:12px;color:#6B7280">Sat 14 Mar · 7:30 pm · Main hall</span><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:13px;font-weight:600">from 300 Kč</span><span style="font-size:12px;font-weight:600;color:#fff;background:#615FFF;border-radius:6px;padding:5px 10px">Buy</span></div></div>
+<div style="border:1px solid #E3E5EA;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px"><b style="font-size:14px">Summer festival</b><span style="font-size:12px;color:#6B7280">Fri 19 Jun · Riverside grounds</span><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:13px;font-weight:600">from 600 Kč</span><span style="font-size:12px;font-weight:600;color:#fff;background:#615FFF;border-radius:6px;padding:5px 10px">Buy</span></div></div>
+<div style="border-radius:10px;background:#F6F6F4;padding:10px 12px;display:flex;justify-content:space-between;font-size:12px"><span>Card payment</span><span style="color:#15803D;font-weight:600">No sign-up</span></div>
+</div>
+</div>
+</div>
+<span style="font-size:12px;color:#6B7280">Left: organizer admin. Right: organizer page for customers · sample data</span>
+</div>
+</section>
+
+<!-- SEASON -->
+<section id="permanentky" style="padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,64px);align-items:center">
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start">
+<span class="m" style="color:#615FFF">03 · Seasons</span>
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Season passes <span class="hl">without Excel.</span></h2>
+<div style="display:flex;flex-direction:column;gap:12px;font-weight:500">
+<span style="display:flex;gap:10px"><span style="color:#615FFF">✓</span>Whole season, one QR code</span>
+<span style="display:flex;gap:10px"><span style="color:#615FFF">✓</span>Your own sales window for passes</span>
+<span style="display:flex;gap:10px"><span style="color:#615FFF">✓</span>Resell the seat when a pass holder can’t come</span>
+</div>
+<a href="#demo" class="btn">Prepare the 2027/28 season <i>→</i></a>
+</div>
+<div style="flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div class="card" style="padding:16px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+<span style="width:40px;height:40px;border-radius:10px;background:#EEF0FF;display:grid;place-items:center;flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#615FFF" stroke-width="2" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></span>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:2px"><b>Season 2027/28 — home matches</b><span style="font-size:13px;color:#6B7280">312 of 400 passes sold · <b style="color:#101114">1 060 800 Kč</b></span></div>
+<span style="font-size:12px;border:1px solid #E3E5EA;border-radius:6px;padding:3px 8px;color:#3F4654">6 matches</span>
+</div>
+<div class="card" style="padding:18px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span class="k">Hall occupancy per match</span><span style="font-size:12px;color:#6B7280">sample data</span></div>
+<div style="display:flex;align-items:stretch;gap:14px;height:200px;border-bottom:1px solid #E3E5EA">
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:82%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:7.32%;background:#D9FF47"></div><div style="height:43.9%;background:#615FFF"></div><div style="height:48.78%;background:#B9B8FF"></div>
+</div>
+</div>
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:92%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:8.7%;background:#D9FF47"></div><div style="height:47.83%;background:#615FFF"></div><div style="height:43.48%;background:#B9B8FF"></div>
+</div>
+</div>
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:75%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:6.67%;background:#D9FF47"></div><div style="height:40.0%;background:#615FFF"></div><div style="height:53.33%;background:#B9B8FF"></div>
+</div>
+</div>
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:95%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:7.37%;background:#D9FF47"></div><div style="height:50.53%;background:#615FFF"></div><div style="height:42.11%;background:#B9B8FF"></div>
+</div>
+</div>
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:90%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:10.0%;background:#D9FF47"></div><div style="height:45.56%;background:#615FFF"></div><div style="height:44.44%;background:#B9B8FF"></div>
+</div>
+</div>
+
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="gy sv" style="display:flex;flex-direction:column;justify-content:flex-end;height:98%;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="height:6.12%;background:#D9FF47"></div><div style="height:53.06%;background:#615FFF"></div><div style="height:40.82%;background:#B9B8FF"></div>
+</div>
+</div>
+
+</div>
+<div style="display:flex;gap:14px"><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 1</span><span class="short">M1</span></span><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 2</span><span class="short">M2</span></span><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 3</span><span class="short">M3</span></span><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 4</span><span class="short">M4</span></span><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 5</span><span class="short">M5</span></span><span style="flex:1;text-align:center;font-size:12px;color:#6B7280"><span class="long">Match 6</span><span class="short">M6</span></span></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:#3F4654">
+<span style="display:flex;gap:6px;align-items:center"><span style="width:10px;height:10px;border-radius:2px;background:#B9B8FF"></span>Pass holders</span>
+<span style="display:flex;gap:6px;align-items:center"><span style="width:10px;height:10px;border-radius:2px;background:#615FFF"></span>Single tickets</span>
+<span style="display:flex;gap:6px;align-items:center"><span style="width:10px;height:10px;border-radius:2px;background:#D9FF47;border:1px solid #C5E83A"></span>Resold seats</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MONEY (brand moment) -->
+<section id="penize" style="background:#101114;color:#fff;padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:center;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:18px"><span class="m" style="color:#D9FF47">04 · Money</span><h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Payout every Monday.</h2></div>
+<div class="clock" style="display:inline-flex;gap:5px;background:#000;padding:8px;border-radius:8px"><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">M</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">O</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:transparent;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center"> </span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">0</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">9</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:transparent;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">:</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">0</span><span style="font:700 clamp(24px,2.6vw,34px)/1 'JetBrains Mono',monospace;color:#D9FF47;background:#1D1E22;border-radius:4px;padding:8px 9px;min-width:.7em;text-align:center">0</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px">
+<div class="up sv" style="border:1px solid #2C2D33;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px"><span class="m" style="color:#8C8F98">01</span><b style="font-size:17px">The customer pays by card</b><span style="font-size:14px;color:#A9ACB5">Payments are processed by Stripe.</span></div>
+<div class="up sv" style="border:1px solid #2C2D33;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px"><span class="m" style="color:#8C8F98">02</span><b style="font-size:17px">Money in your account</b><span style="font-size:14px;color:#A9ACB5">In Stripe, not with us.</span></div>
+<div class="up sv" style="border:1px solid #2C2D33;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px"><span class="m" style="color:#8C8F98">03</span><b style="font-size:17px">Invoice in your name</b><span style="font-size:14px;color:#A9ACB5">Automatic, with your numbering.</span></div>
+<div class="up sv" style="border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;background:#615FFF"><span class="m">04</span><b style="font-size:17px">Payout to your bank</b><span style="font-size:14px">Every week, not after the event.</span></div>
+</div>
+</div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="kalkulacka" style="background:#fff;border-top:1px solid #E3E5EA;border-bottom:1px solid #E3E5EA;padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,64px);align-items:stretch">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<span class="m" style="color:#615FFF">05 · Calculator</span>
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">What does <span class="hl">ticketing cost you?</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px">
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Tickets per year</span><input type="number" min="0" step="100" value="3000" id="c-tickets"></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Average price, Kč</span><input type="number" min="0" step="10" value="300" id="c-price"></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Portal commission, %*</span><input type="number" min="0" max="30" step="0.5" value="8" id="c-fee"></label>
+</div>
+<span style="font-size:12px;color:#6B7280">*Large Czech ticket portals typically charge around 8 % · source: expats.cz</span>
+</div>
+<div style="flex:1 1 420px;min-width:0;background:#101114;color:#fff;border-radius:16px;padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;gap:14px">
+<span class="k" style="color:#A9ACB5">You pay the portal per year</span>
+<div class="big" style="font:700 clamp(42px,5.6vw,68px)/1 'JetBrains Mono',monospace;color:#D9FF47;white-space:nowrap"><span id="c-cost">72 000</span> Kč</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="height:10px;border-radius:5px;overflow:hidden;background:#2C2D33;display:flex"><div id="c-keep" style="width:92%;background:#615FFF;transition:width .4s"></div><div style="flex:1;background:#FF5A4F"></div></div>
+<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#A9ACB5"><span>Revenue <span id="c-rev">900 000</span> Kč</span><span style="color:#FF7A70">Portal commission</span></div>
+</div>
+<div style="margin-top:auto;border-top:1px solid #2C2D33;padding-top:18px;display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+<b style="font-size:17px">With Ticketify: terms based on your volume. An exact number within 24 hours.</b>
+<a href="#demo" class="btn">Calculate it for me <i>→</i></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- COMPARISON -->
+<section style="padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Typical portal <span class="hl">vs. Ticketify</span></h2>
+<div class="card mob-hide" style="overflow-x:auto">
+<table style="width:100%;min-width:560px;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="border-bottom:1px solid #E3E5EA"></th><th class="k" style="text-align:left;padding:14px 18px;border-bottom:1px solid #E3E5EA">Typical portal</th><th class="k" style="text-align:left;padding:14px 18px;background:#EEF0FF;color:#615FFF;border-bottom:1px solid #DADCFF">Ticketify</th></tr></thead>
+<tbody>
+
+<tr><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;font-weight:600">A link per channel</td><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;color:#6B7280">✕ One for all</td><td style="padding:14px 18px;border-bottom:1px solid #DADCFF;background:#EEF0FF;font-weight:700;color:#3B39C9">✓ One for each</td></tr>
+
+<tr><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;font-weight:600">Who knows the customers</td><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;color:#6B7280">✕ Mostly the portal</td><td style="padding:14px 18px;border-bottom:1px solid #DADCFF;background:#EEF0FF;font-weight:700;color:#3B39C9">✓ You, per GDPR</td></tr>
+
+<tr><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;font-weight:600">Which ads sell</td><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;color:#6B7280">✕ You don’t know</td><td style="padding:14px 18px;border-bottom:1px solid #DADCFF;background:#EEF0FF;font-weight:700;color:#3B39C9">✓ You know exactly</td></tr>
+
+<tr><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;font-weight:600">Payout</td><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;color:#6B7280">✕ Often after the event</td><td style="padding:14px 18px;border-bottom:1px solid #DADCFF;background:#EEF0FF;font-weight:700;color:#3B39C9">✓ Every week</td></tr>
+
+<tr><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;font-weight:600">New features</td><td style="padding:14px 18px;border-bottom:1px solid #F0F1F4;color:#6B7280">✕ As the portal decides</td><td style="padding:14px 18px;border-bottom:1px solid #DADCFF;background:#EEF0FF;font-weight:700;color:#3B39C9">✓ Based on organizers’ needs</td></tr>
+
+</tbody>
+</table>
+</div>
+<div class="card mob-only" style="display:flex;flex-direction:column;overflow:hidden">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 16px;border-bottom:1px solid #E3E5EA"><span class="k">Typical portal</span><span class="k" style="color:#615FFF">Ticketify</span></div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px"><b>A link per channel</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;align-items:center"><span style="color:#6B7280">✕ One for all</span><span style="background:#EEF0FF;color:#3B39C9;font-weight:700;border-radius:6px;padding:3px 8px">✓ One for each</span></div></div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px"><b>Who knows the customers</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;align-items:center"><span style="color:#6B7280">✕ Mostly the portal</span><span style="background:#EEF0FF;color:#3B39C9;font-weight:700;border-radius:6px;padding:3px 8px">✓ You, per GDPR</span></div></div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px"><b>Which ads sell</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;align-items:center"><span style="color:#6B7280">✕ You don’t know</span><span style="background:#EEF0FF;color:#3B39C9;font-weight:700;border-radius:6px;padding:3px 8px">✓ You know exactly</span></div></div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px"><b>Payout</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;align-items:center"><span style="color:#6B7280">✕ Often after the event</span><span style="background:#EEF0FF;color:#3B39C9;font-weight:700;border-radius:6px;padding:3px 8px">✓ Every week</span></div></div>
+
+<div style="padding:14px 16px;border-bottom:1px solid #F0F1F4;display:flex;flex-direction:column;gap:8px"><b>New features</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;align-items:center"><span style="color:#6B7280">✕ As the portal decides</span><span style="background:#EEF0FF;color:#3B39C9;font-weight:700;border-radius:6px;padding:3px 8px">✓ Based on organizers’ needs</span></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- SWITCH -->
+<section style="padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-wrap:wrap;gap:20px 64px;align-items:flex-end;justify-content:space-between">
+<h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Turnkey <span class="hl">switch.</span></h2>
+<span style="font-size:15px;color:#3F4654">A direct line to the founders, no waiting for support.</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px">
+<div class="card" style="padding:18px 20px;display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Intro call</b><span style="font-size:12px;color:#6B7280">30 min</span></div>
+<div class="card" style="padding:18px 20px;display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Sales setup</b><span style="font-size:12px;color:#6B7280">with you</span></div>
+<div class="card" style="padding:18px 20px;display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Campaign links</b><span style="font-size:12px;color:#6B7280">we prepare them</span></div>
+<div class="card" style="padding:18px 20px;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#EEF0FF;border-color:#DADCFF"><b style="color:#3B39C9">Sales launch</b><span style="font-size:12px;color:#3B39C9">first sales</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="#demo" class="btn">Plan the switch <i>→</i></a></div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding:0 0 clamp(64px,8vw,104px)">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,64px)">
+<div style="flex:1 1 280px;display:flex;flex-direction:column;gap:18px;align-items:flex-start"><h2 class="d" style="font-size:clamp(34px,4.4vw,60px)">Questions</h2><span style="color:#3F4654">Didn’t find an answer? Write to info@ticketify.cc.</span></div>
+<div class="card" style="flex:2 1 560px;min-width:0;padding:0 22px">
+<details style="border-bottom:1px solid #E3E5EA"><summary style="display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px"><b>How much does Ticketify cost?</b><span class="pm" style="font-size:22px;transition:transform .2s;color:#615FFF">+</span></summary><p style="margin:0 0 18px;color:#3F4654">It depends on your volume and type of events. The customer pays a service fee on top of the ticket price. An exact number within 24 hours.</p></details>
+<details style="border-bottom:1px solid #E3E5EA"><summary style="display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px"><b>Who knows the customers?</b><span class="pm" style="font-size:22px;transition:transform .2s;color:#615FFF">+</span></summary><p style="margin:0 0 18px;color:#3F4654">You do, to the extent GDPR allows. We hide nothing from you.</p></details>
+<details style="border-bottom:1px solid #E3E5EA"><summary style="display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px"><b>Do I need my own website or e-shop?</b><span class="pm" style="font-size:22px;transition:transform .2s;color:#615FFF">+</span></summary><p style="margin:0 0 18px;color:#3F4654">No. On Ticketify you get an organizer page with all your events and share links to it anywhere.</p></details>
+<details><summary style="display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px"><b>What if an event is cancelled?</b><span class="pm" style="font-size:22px;transition:transform .2s;color:#615FFF">+</span></summary><p style="margin:0 0 18px;color:#3F4654">Customers get the ticket price back and the credit note is issued automatically.</p></details>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="demo" style="background:#615FFF;color:#fff;padding:clamp(64px,8vw,104px) 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,64px);align-items:center">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h2 class="d" style="font-size:clamp(42px,6.2vw,88px)">Try it on your <span style="background:#D9FF47;color:#101114;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone">next event.</span></h2>
+<span style="font-size:17px">30 minutes, on your own example. We’ll get back to you within 24 hours.</span>
+<a href="https://www.instagram.com/ticketify.cc/" target="_blank" rel="noopener" style="display:inline-flex;gap:8px;align-items:center;color:#fff;font-size:15px;text-decoration:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Follow us on Instagram</span> <b>@ticketify.cc</b></a>
+</div>
+<form id="lead-form" novalidate class="card" style="flex:1 1 420px;min-width:0;color:#101114;padding:clamp(22px,3vw,30px);display:flex;flex-direction:column;gap:14px;border:0;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px">
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Name <span aria-hidden="true" style="color:#DC2626">*</span></span><input type="text" id="f-name" name="name" autocomplete="name" required aria-required="true" maxlength="120" aria-describedby="e-name"><span class="ferr" id="e-name" hidden></span></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Organization <span aria-hidden="true" style="color:#DC2626">*</span></span><input type="text" id="f-org" name="org" autocomplete="organization" required aria-required="true" maxlength="160" aria-describedby="e-org"><span class="ferr" id="e-org" hidden></span></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Email <span aria-hidden="true" style="color:#DC2626">*</span></span><input type="email" id="f-email" name="email" autocomplete="email" required aria-required="true" maxlength="254" aria-describedby="e-email"><span class="ferr" id="e-email" hidden></span></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span class="k">Phone <span aria-hidden="true" style="color:#DC2626">*</span></span><input type="tel" id="f-phone" name="phone" autocomplete="tel" required aria-required="true" maxlength="40" aria-describedby="e-phone"><span class="ferr" id="e-phone" hidden></span></label>
+</div>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#3F4654;cursor:pointer"><input type="checkbox" id="f-consent" name="consent" required aria-required="true" aria-describedby="e-consent" style="width:20px;height:20px;margin:1px 0 0;accent-color:#615FFF;flex:none"><span>I agree to the processing of my details to arrange the demo. <a href="/en/privacy">Privacy policy</a>.</span></label><span class="ferr" id="e-consent" hidden></span>
+<span style="font-size:12px;color:#6B7280"><span aria-hidden="true" style="color:#DC2626">*</span> Required fields</span>
+<button type="submit" id="f-submit" disabled class="btn" style="justify-content:space-between">Book a 30-min demo <i>→</i></button>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><p id="lead-msg" role="alert" style="margin:0;font-size:14px;color:#B42318" hidden></p>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#101114;color:#A9ACB5;padding:44px 0 28px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:28px;font-size:14px">
+<div style="display:flex;flex-wrap:wrap;gap:28px 48px;justify-content:space-between;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:380px">
+<span style="color:#fff;font-weight:600">Ticketify · ticketing that shows what sells</span>
+<a href="https://www.instagram.com/ticketify.cc/" target="_blank" rel="noopener" aria-label="Ticketify on Instagram" style="display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;font-weight:600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@ticketify.cc</a>
+</div>
+<nav style="display:flex;flex-wrap:wrap;gap:20px 56px">
+<div style="display:flex;flex-direction:column;gap:10px"><span class="k" style="color:#8C8F98">Product</span><a href="https://organizer.ticketify.cc" style="text-decoration:none">For organizers</a><a href="https://ticketify.cc" style="text-decoration:none">Shop</a><span>info@ticketify.cc</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span class="k" style="color:#8C8F98">Legal</span><a href="/en/privacy" style="text-decoration:none">Privacy policy</a><a href="/en/cookies" style="text-decoration:none">Cookies</a><a href="/en/terms" style="text-decoration:none">Terms of use</a><a href="#cookie-settings" data-cookie-settings="" style="text-decoration:none">Cookie settings</a></div>
+</nav>
+</div>
+<div style="border-top:1px solid #2C2D33;padding-top:18px;font-size:12px;color:#8C8F98">© 2026 [TO FILL: company name] · Company ID [TO FILL] · [TO FILL: registered office]</div>
+</div>
+</footer>
+
+</div>
+<script>
+window.CB = {"title": "Cookies & privacy", "text": "We only use the necessary storage the website needs to work. Analytics and marketing tools run only with your consent. More in our <a href=\"/en/cookies\">cookie policy</a> and <a href=\"/en/privacy\">privacy policy</a>. Use of the website is governed by the <a href=\"/en/terms\">terms of use</a>.", "accept": "Accept all", "necessary": "Necessary only", "settings": "Settings", "save": "Save choice", "always": "Always active", "necLabel": "Necessary", "necDesc": "Stores your choice.", "anLabel": "Analytics", "anDesc": "Measuring website traffic.", "mkLabel": "Marketing", "mkDesc": "Campaign measurement and relevant ads."};
+(function () {
+  // Cookie consent. Optional tools are added to the page as script tags with
+  // type="text/plain" and data-consent="analytics" or "marketing";
+  // they run only after the visitor agrees to that category.
+  var KEY = 'tfy_consent', MAX_AGE = 365 * 864e5, T = window.CB || {}, box = null;
+
+  function read() {
+    try {
+      var c = JSON.parse(localStorage.getItem(KEY));
+      if (c && c.v === 1 && Date.now() - c.t < MAX_AGE) return c;
+    } catch (e) {}
+    return null;
+  }
+
+  function apply(c) {
+    window.tfyConsent = c;
+    var list = document.querySelectorAll('script[type="text/plain"][data-consent]');
+    for (var i = 0; i < list.length; i++) {
+      var s = list[i];
+      if (!c[s.getAttribute('data-consent')] || s.getAttribute('data-done')) continue;
+      var n = document.createElement('script');
+      if (s.src) n.src = s.src;
+      n.text = s.text;
+      s.setAttribute('data-done', '1');
+      s.parentNode.insertBefore(n, s.nextSibling);
+    }
+    try { document.dispatchEvent(new CustomEvent('tfy:consent', { detail: c })); } catch (e) {}
+  }
+
+  function save(analytics, marketing) {
+    var prev = read();
+    var c = { v: 1, t: Date.now(), analytics: !!analytics, marketing: !!marketing };
+    try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
+    close();
+    // A tool that already ran cannot be unloaded: reload when consent is withdrawn.
+    if (prev && ((prev.analytics && !c.analytics) || (prev.marketing && !c.marketing))) { location.reload(); return; }
+    apply(c);
+  }
+
+  function close() { if (box) { box.remove(); box = null; } }
+
+  function open(withSettings) {
+    close();
+    var c = read() || { analytics: false, marketing: false };
+    box = document.createElement('div');
+    box.className = 'cb';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-labelledby', 'cb-title');
+    box.innerHTML =
+      '<h2 id="cb-title">' + T.title + '</h2><p>' + T.text + '</p>' +
+      '<div class="cb-set"' + (withSettings ? '' : ' hidden') + '>' +
+        '<div class="opt"><span><b>' + T.necLabel + '</b><br><small>' + T.necDesc + '</small></span><small class="on">' + T.always + '</small></div>' +
+        '<label class="opt"><span><b>' + T.anLabel + '</b><br><small>' + T.anDesc + '</small></span><input type="checkbox" id="cb-an"' + (c.analytics ? ' checked' : '') + '></label>' +
+        '<label class="opt"><span><b>' + T.mkLabel + '</b><br><small>' + T.mkDesc + '</small></span><input type="checkbox" id="cb-mk"' + (c.marketing ? ' checked' : '') + '></label>' +
+      '</div>' +
+      '<div class="row">' +
+        '<button type="button" class="pri" data-a="all">' + T.accept + '</button>' +
+        '<button type="button" class="pri" data-a="nec">' + T.necessary + '</button>' +
+        '<button type="button" class="sec" data-a="' + (withSettings ? 'save' : 'set') + '">' + (withSettings ? T.save : T.settings) + '</button>' +
+      '</div>';
+    box.addEventListener('click', function (e) {
+      var a = e.target.getAttribute && e.target.getAttribute('data-a');
+      if (a === 'all') save(true, true);
+      else if (a === 'nec') save(false, false);
+      else if (a === 'save') save(box.querySelector('#cb-an').checked, box.querySelector('#cb-mk').checked);
+      else if (a === 'set') {
+        box.querySelector('.cb-set').hidden = false;
+        e.target.setAttribute('data-a', 'save');
+        e.target.textContent = T.save;
+      }
+    });
+    document.body.appendChild(box);
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-cookie-settings]');
+    if (t) { e.preventDefault(); open(true); }
+  });
+
+  var current = read();
+  if (current) apply(current); else open(false);
+})();
+
+</script>
+<script>
+window.L = {"name": "Enter your name.", "org": "Enter your organization.", "email": "Enter a valid email address.", "phone": "Enter a phone number (at least 4 characters).", "consent": "Please agree to the processing of your details.", "invalid": "Please check the highlighted fields.", "rate": "Too many attempts. Please try again in a few minutes.", "send": "We couldn’t send your request. Write to us at info@ticketify.cc.", "generic": "Something went wrong. Please try again.", "sending": "Sending…", "thanksTitle": "Thank you!", "thanksText": "We’ll get back to you within 24 hours.", "locale": "en"};
+(function () {
+  var L = window.L || {};
+  var fmt = function (n) { return Math.round(n).toLocaleString('cs-CZ'); };
+  var num = function (el) { var n = parseFloat(el.value); return isFinite(n) && n > 0 ? n : 0; };
+
+  // Calculator
+  var t = document.getElementById('c-tickets'), p = document.getElementById('c-price'), f = document.getElementById('c-fee');
+  var cost = document.getElementById('c-cost'), rev = document.getElementById('c-rev'), keep = document.getElementById('c-keep');
+  function calc() {
+    var revenue = num(t) * num(p), fee = Math.min(num(f), 100);
+    cost.textContent = fmt(revenue * fee / 100);
+    rev.textContent = fmt(revenue);
+    keep.style.width = (100 - fee) + '%';
+  }
+  [t, p, f].forEach(function (el) { if (el) el.addEventListener('input', calc); });
+
+  // Demo request form -> POST /api/lead
+  var form = document.getElementById('lead-form');
+  if (!form) return;
+  var consent = document.getElementById('f-consent'), submit = document.getElementById('f-submit'), msg = document.getElementById('lead-msg');
+  var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var FIELDS = ['name', 'org', 'email', 'phone'];
+
+  function val(n) { return (form.elements[n].value || '').trim(); }
+  function check(n) {
+    var v = val(n);
+    if (n === 'email') return EMAIL.test(v);
+    if (n === 'phone') return v.length >= 4;
+    return v.length > 0;
+  }
+  function mark(n, ok) {
+    var el = n === 'consent' ? consent : form.elements[n], e = document.getElementById('e-' + n);
+    if (n !== 'consent') el.classList.toggle('inv', !ok);
+    el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    e.textContent = ok ? '' : L[n];
+    e.hidden = ok;
+  }
+  function show(text) { msg.textContent = text; msg.hidden = !text; }
+
+  FIELDS.forEach(function (n) {
+    var el = form.elements[n], touched = false;
+    el.addEventListener('blur', function () { if (val(n)) { touched = true; mark(n, check(n)); } });
+    el.addEventListener('input', function () { if (touched || el.classList.contains('inv')) mark(n, check(n)); });
+  });
+  consent.addEventListener('change', function () {
+    submit.disabled = !consent.checked;
+    if (consent.checked) mark('consent', true);
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = FIELDS.filter(function (n) { var ok = check(n); mark(n, ok); return !ok; });
+    if (!consent.checked) { mark('consent', false); bad.push('consent'); }
+    if (bad.length) {
+      show(L.invalid);
+      (bad[0] === 'consent' ? consent : form.elements[bad[0]]).focus();
+      return;
+    }
+    var data = { name: val('name'), org: val('org'), email: val('email'), phone: val('phone'), consent: true, locale: L.locale, website: val('website') };
+    var label = submit.firstChild.nodeValue;
+    submit.disabled = true;
+    submit.firstChild.nodeValue = L.sending + ' ';
+    show('');
+    fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) {
+        if (r.ok) {
+          form.innerHTML = '<div role="status" style="padding:12px 0;display:flex;flex-direction:column;gap:8px"><b style="font-size:22px"></b><span style="color:#3F4654"></span></div>';
+          form.querySelector('b').textContent = L.thanksTitle;
+          form.querySelector('span').textContent = L.thanksText;
+          return;
+        }
+        return r.json().catch(function () { return {}; }).then(function (b) {
+          submit.disabled = false;
+          submit.firstChild.nodeValue = label;
+          var field = b && b.error && b.error.field;
+          if (r.status === 400 && field && field !== 'unknown') mark(field, false);
+          show(r.status === 400 ? L.invalid : r.status === 429 ? L.rate : r.status === 502 ? L.send : L.generic);
+        });
+      })
+      .catch(function () { submit.disabled = false; submit.firstChild.nodeValue = label; show(L.generic); });
+  });
+})();
+
+</script>
+<!-- Optional tools go here and run only after consent, e.g.
+<script type="text/plain" data-consent="analytics"> ... </script>
+<script type="text/plain" data-consent="marketing"> ... </script> -->
+</body>
+</html>
